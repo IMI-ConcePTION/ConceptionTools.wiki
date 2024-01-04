@@ -6,6 +6,7 @@
   - [Tools to support Extract, Transform and Load of data sources to the ConcePTION CDM](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#tools-to-support-extract-transform-and-load-of-data-sources-to-the-conception-cdm)
   - [Open source functions to build and document study scripts](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#open-source-functions-to-build-and-document-study-scripts)
   - [Link to the repositories of the ConcePTION Demonstration Projects](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#link-to-the-repositories-of-the-conception-demonstration-projects)
+  - [Published studies based on the ConcePTION CDM](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#published-studies-based-on-the-conception-cdm)
 
 ## ConcePTION Common Data Model documentation
 
@@ -34,6 +35,8 @@ The process to Extract, Transform and Load (ETL) a data source to the ConcePTION
 
 A template of the ETL Documentation Document is available [at this link](https://docs.google.com/document/d/1ITGlaw9dQV1axn8iIIEyqHVbDybx8s7S/edit
 ), and a completed example is [at this link](https://docs.google.com/document/d/1QXUkud6-O_jimjL_iMivQH056X-X0oJm/edit).
+
+The requirements for a script executing the ETL design are described [at this link](https://docs.google.com/document/d/1qpOyEg3fLhhd_bTN9ITIocidO7Aopeba/edit).
 
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#conceptiontools)
 
@@ -78,5 +81,22 @@ The following packages are under development
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#conceptiontools)
 
 ## Link to the repositories of the ConcePTION Demonstration Projects
+
+  - [Demonstration Project 1]()
+  - [Demonstration Project 2]()
+  - [Demonstration Project 3]()
+  - [Demonstration Project 4]() (access currently restricted)
+  - [Demonstration Project 5]() (access currently restricted)
+
+[Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#conceptiontools)
+
+## Published studies based on the ConcePTION CDM
+
+  - Riefolo F, Castillo-Cano B, Martín-Pérez M, Messina D, Elbers R, Brink-Kwakkel D, et al. Effectiveness of homologous/heterologous booster COVID-19 vaccination schedules against severe illness in general population and clinical subgroups in three European countries. Vaccine. 2023 Oct 17; Available from: https://www.sciencedirect.com/science/article/pii/S0264410X23011817
+  - Durán CE, Riera-Arnau J, Abtahi S, Pajouheshnia R, Hoxhaj V, Gamba M, et al. Impact of the 2018 revised Pregnancy Prevention Programme by the European Medicines Agency on the use of oral retinoids in females of childbearing age in Denmark, Italy, Netherlands, and Spain: an interrupted time series analysis. Front Pharmacol. 2023;14:1207976. 
+  - Abtahi S, Pajouheshnia R, Durán CE, Riera-Arnau J, Gamba M, Alsina E, et al. Impact of 2018 EU Risk Minimisation Measures and Revised Pregnancy Prevention Programme on Utilisation and Prescribing Trends of Medicinal Products Containing Valproate: An Interrupted Time Series Study. Drug Saf. 2023 Jun 9; 
+  - Bots SH, Riera-Arnau J, Belitser SV, Messina D, Aragón M, Alsina E, et al. Myocarditis and pericarditis associated with SARS-CoV-2 vaccines: A population-based descriptive cohort and a nested self-controlled risk interval study using electronic health care data from four European countries. Frontiers in Pharmacology. 2022;13. Available from: https://www.frontiersin.org/articles/10.3389/fphar.2022.1038043
+  - Willame C, Dodd C, van der Aa L, Picelli G, Emborg HD, Kahlert J, et al. Incidence Rates of Autoimmune Diseases in European Healthcare Databases: A Contribution of the ADVANCE Project. Drug Saf. 2021 Mar;44(3):383–95. 
+
 
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#conceptiontools)
