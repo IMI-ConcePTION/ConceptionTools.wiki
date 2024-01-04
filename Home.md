@@ -19,7 +19,7 @@ The ConcePTION CDM version 2.2. is documented as follows
 
 A simulated instance of the ConcePTION CDM is available [at this link](https://github.com/IMI-ConcePTION/DP3-MS-SLE/tree/main/i_simulated_data_instance).
 
-[Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#conceptiontools)
+[Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
 
 ## ConcePTION Catalogue of data sources
 
@@ -27,7 +27,7 @@ The ConcePTION Catalogue of data sources was described in [this deliverable](htt
 
 It can be accessed [at this link](https://conception-acc.molgeniscloud.org/conception/catalogue/#/) upon registration. Registration is currently restricted to members of the ConcePTION Consortium. 
 
-[Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#conceptiontools)
+[Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
 
 ## Tools to support Extract, Transform and Load of data sources to the ConcePTION CDM
 
@@ -38,7 +38,7 @@ A template of the ETL Documentation Document is available [at this link](https:/
 
 The requirements for a script executing the ETL design are described [at this link](https://docs.google.com/document/d/1qpOyEg3fLhhd_bTN9ITIocidO7Aopeba/edit).
 
-[Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#conceptiontools)
+[Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
 
 ## Open source functions to build and document study scripts
 
@@ -78,7 +78,7 @@ The following packages are under development
   
    - [GenerateMatchedDataset](https://github.com/ARS-toscana/GenerateMatchedDataset/wiki): this function takes as input at least two datasets, main_input and candidate_matches, each listing units of observations just once. It generates pairwise combinations of the units of observations, matched on a number of criteria, which may or may not involve time. A limited number of pairs per each unit of observation of main_input may be specified, or the complete set of pairs may be generated, if requested and if memory allows.
 
-[Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#conceptiontools)
+[Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
 
 ## Link to the repositories of the ConcePTION Demonstration Projects
 
@@ -88,7 +88,7 @@ The following packages are under development
   - [Demonstration Project 4]() (access currently restricted)
   - [Demonstration Project 5]() (access currently restricted)
 
-[Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#conceptiontools)
+[Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
 
 ## Published studies based on the ConcePTION pipeline
 
@@ -99,4 +99,4 @@ The following packages are under development
   - Willame C, Dodd C, Durán C, Elbers R, Gini R, Bartolini C, et al. Background rates of 41 Adverse Events of Special Interest for COVID-19 vaccines in 10 European healthcare databases - An ACCESS cohort study. Vaccine. 2022 Nov 22; Available from: https://www.sciencedirect.com/science/article/pii/S0264410X22014293. 
 
 
-[Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#conceptiontools)
+[Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
