@@ -6,7 +6,7 @@
   - [Tools to support Extract, Transform and Load of data sources to the ConcePTION CDM](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#tools-to-support-extract-transform-and-load-of-data-sources-to-the-conception-cdm)
   - [Open source functions to build and document study scripts](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#open-source-functions-to-build-and-document-study-scripts)
   - [Link to the repositories of the ConcePTION Demonstration Projects](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#link-to-the-repositories-of-the-conception-demonstration-projects)
-  - [Published studies based on the ConcePTION CDM](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#published-studies-based-on-the-conception-cdm)
+  - [Published studies based on the ConcePTION pipeline](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#published-studies-based-on-the-conception-pipeline)
 
 ## ConcePTION Common Data Model documentation
 
@@ -90,7 +90,7 @@ The following packages are under development
 
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#conceptiontools)
 
-## Published studies based on the ConcePTION CDM
+## Published studies based on the ConcePTION pipeline
 
   - Riefolo F, Castillo-Cano B, Martín-Pérez M, Messina D, Elbers R, Brink-Kwakkel D, et al. Effectiveness of homologous/heterologous booster COVID-19 vaccination schedules against severe illness in general population and clinical subgroups in three European countries. Vaccine. 2023 Oct 17; Available from: https://www.sciencedirect.com/science/article/pii/S0264410X23011817
   - Durán CE, Riera-Arnau J, Abtahi S, Pajouheshnia R, Hoxhaj V, Gamba M, et al. Impact of the 2018 revised Pregnancy Prevention Programme by the European Medicines Agency on the use of oral retinoids in females of childbearing age in Denmark, Italy, Netherlands, and Spain: an interrupted time series analysis. Front Pharmacol. 2023;14:1207976. 
