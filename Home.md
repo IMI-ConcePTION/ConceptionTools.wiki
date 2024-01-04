@@ -1,5 +1,21 @@
 # ConceptionTools
 
+## Contents
+  - [ConcePTION Common Data Model documentation](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#conception-common-data-model-documentation)
+  - [ConcePTION Catalogue of data sources](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#conception-catalogue-of-data-sources)
+  - [Tools to support Extract, Transform and Load to the ConcePTION CDM]()
+  - [Open source functions to build and document study scripts]()
+  - [Link to the repositories of the ConcePTION Demonstration Projects]()
+
+
+## ConcePTION Common Data Model documentation
+
+## ConcePTION Catalogue of data sources
+
+## Tools to support Extract, Transform and Load data sources to the ConcePTION CDM
+
+## Open source functions to build and document study scripts
+
 Multiple open source functions are available to support studies conducted with the ConcePTION pipeline 
 
 - **packages to retrieve records from the data**
@@ -22,12 +38,18 @@ Multiple open source functions are available to support studies conducted with t
    - [CountPersonTime](https://github.com/IMI-ConcePTION/CountPersonTime): this function splits the person time of each person, discards person time that is outside of the study period, and labels the remaining period with calendar years (or months or days) according to (possibly time-dependent) categorical variables; moreover, it computes person time per each of the events of interest, by applying censoring after the first occurrence of the event, and indicates whether an event is observed; finally, it counts events; the putput can be individual or aggregated.
    - [CountPrevalence](https://github.com/IMI-ConcePTION/CountPrevalence): this function is meant to be used in studies where point and/or period prevalence of one or more conditions, or prevalence of use of a medicinal product, need to be computed in multiple points or spans of times (years, or months, ...), possibly across strata of categorical variables such as age band and/or sex.
 
+   - **packages to produce archives of results** 
+
+  - [Cube](https://github.com/ARS-toscana/Cube/wiki): this function takes as input a dataset with measures labelled with a combination of the minimum levels of a set of predefined dimensions. A _dimension_ is a set of variables in hierarchical order. The set of variables in a dimension are called its _levels_. The function applies summary statistics (sum, mean, ...) to specified numeric columns. Summary statistics are computed over all the permutations of all levels of the dimensions, thus generating partial statistics.
+
    
 - **tools to support study design** 
-   - [create_diagram](https://github.com/ARS-toscana/draw.ioR): this function is meant to generate the computational graph of a script, based on the index file of the intermediate datasets.
+   - [create_diagram](https://github.com/ARS-toscana/draw.ioR/wiki): this is a set of functions (in the future a package) which aims to transform an spreadsheet containing name of scripts and their input and output datasets to an XML understood by the software draw.io (now reachable to [diagrams.net](https://www.diagrams.net/)). After importing the diagram to draw.io, it can be modified in a GUI and exported as an image or HTML. Additional functionalities are under development, including the ability to link name of the scripts to the actula code in a GitHub repository, and to read codebooks of the input/output datasets to transform them in html pages, also linked to the the diagram. 
    
 The following packages are under development
 
    - [CreateDaysOfTreatment](https://github.com/IMI-ConcePTION/CreateDaysOfTreatment): this function takes as input a dataset containing longitudinal records of prescriptions or dispensings, alongside with other information (e.g., Defined Daily Dose (DDD)), and a ‘recipe’ of choice of the investigator. The output of CreateDOT is a new variable containing the number of days of treatment prescribed/dispensed, per individual prescription/dispensing record. 
   
+   - [GenerateMatchedDataset](https://github.com/ARS-toscana/GenerateMatchedDataset/wiki): this function takes as input at least two datasets, main_input and candidate_matches, each listing units of observations just once. It generates pairwise combinations of the units of observations, matched on a number of criteria, which may or may not involve time. A limited number of pairs per each unit of observation of main_input may be specified, or the complete set of pairs may be generated, if requested and if memory allows.
 
+## Link to the repositories of the ConcePTION Demonstration Projects
