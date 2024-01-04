@@ -82,9 +82,9 @@ The following packages are under development
 
 ## Link to the repositories of the ConcePTION Demonstration Projects
 
-  - [Demonstration Project 1]()
-  - [Demonstration Project 2]()
-  - [Demonstration Project 3]()
+  - [Demonstration Project 1](https://github.com/IMI-ConcePTION/DP1-Neuropathic-pain)
+  - [Demonstration Project 2](https://github.com/IMI-ConcePTION/DP2_SSRI-SNRI)
+  - [Demonstration Project 3](https://github.com/IMI-ConcePTION/DP3-MS-SLE)
   - [Demonstration Project 4]() (access currently restricted)
   - [Demonstration Project 5]() (access currently restricted)
 
