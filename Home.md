@@ -3,16 +3,27 @@
 ## Contents
   - [ConcePTION Common Data Model documentation](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#conception-common-data-model-documentation)
   - [ConcePTION Catalogue of data sources](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#conception-catalogue-of-data-sources)
-  - [Tools to support Extract, Transform and Load to the ConcePTION CDM]()
-  - [Open source functions to build and document study scripts]()
-  - [Link to the repositories of the ConcePTION Demonstration Projects]()
-
+  - [Tools to support Extract, Transform and Load of data sources to the ConcePTION CDM](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#tools-to-support-extract-transform-and-load-of-data-sources-to-the-conception-cdm)
+  - [Open source functions to build and document study scripts](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#open-source-functions-to-build-and-document-study-scripts)
+  - [Link to the repositories of the ConcePTION Demonstration Projects](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#link-to-the-repositories-of-the-conception-demonstration-projects)
 
 ## ConcePTION Common Data Model documentation
 
+The ConcePTION Common Data Model (CDM) version 2.2. is documented as follows
+  - data tables at [this link](https://docs.google.com/spreadsheets/d/1hc-TBOfEzRBthGP78ZWIa13C0RdhU7bK/edit#gid=1487494279)
+  - vocabulary at [this link](https://docs.google.com/spreadsheets/d/1idAEKC440rkIYIxCSRmEVgEPj_UouUI-I3kxNCpJt3U/edit#gid=583543248)
+  - suggestions to the vocabulary at [this link](https://docs.google.com/spreadsheets/d/1vPZwzQyjXlmmE1vvx3r1Jkw3Juz2DLjU9dKgEo8MijE/edit#gid=1097236952)
+
+[Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#conceptiontools)
+
 ## ConcePTION Catalogue of data sources
 
-## Tools to support Extract, Transform and Load data sources to the ConcePTION CDM
+
+[Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#conceptiontools)
+
+## Tools to support Extract, Transform and Load of data sources to the ConcePTION CDM
+
+[Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#conceptiontools)
 
 ## Open source functions to build and document study scripts
 
@@ -52,4 +63,8 @@ The following packages are under development
   
    - [GenerateMatchedDataset](https://github.com/ARS-toscana/GenerateMatchedDataset/wiki): this function takes as input at least two datasets, main_input and candidate_matches, each listing units of observations just once. It generates pairwise combinations of the units of observations, matched on a number of criteria, which may or may not involve time. A limited number of pairs per each unit of observation of main_input may be specified, or the complete set of pairs may be generated, if requested and if memory allows.
 
+[Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#conceptiontools)
+
 ## Link to the repositories of the ConcePTION Demonstration Projects
+
+[Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#conceptiontools)
