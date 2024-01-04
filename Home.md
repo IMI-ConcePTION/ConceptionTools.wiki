@@ -9,19 +9,31 @@
 
 ## ConcePTION Common Data Model documentation
 
-The ConcePTION Common Data Model (CDM) version 2.2. is documented as follows
+The ConcePTION Common Data Model (CDM) was introduced in the paper by Thurin and colleagues, available at [this link](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9299060/).
+
+The ConcePTION CDM version 2.2. is documented as follows
   - data tables at [this link](https://docs.google.com/spreadsheets/d/1hc-TBOfEzRBthGP78ZWIa13C0RdhU7bK/edit#gid=1487494279)
   - vocabulary at [this link](https://docs.google.com/spreadsheets/d/1idAEKC440rkIYIxCSRmEVgEPj_UouUI-I3kxNCpJt3U/edit#gid=583543248)
   - suggestions to the vocabulary at [this link](https://docs.google.com/spreadsheets/d/1vPZwzQyjXlmmE1vvx3r1Jkw3Juz2DLjU9dKgEo8MijE/edit#gid=1097236952)
+
+A simulated instance of the ConcePTION CDM is available [at this link](https://github.com/IMI-ConcePTION/DP3-MS-SLE/tree/main/i_simulated_data_instance).
 
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#conceptiontools)
 
 ## ConcePTION Catalogue of data sources
 
+The ConcePTION Catalogue of data sources was described in [this deliverable](https://www.imi-conception.eu/results/deliverables/).
+
+It can be accessed [at this link](https://conception-acc.molgeniscloud.org/conception/catalogue/#/) upon registration. Registration is currently restricted to members of the ConcePTION Consortium. 
 
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#conceptiontools)
 
 ## Tools to support Extract, Transform and Load of data sources to the ConcePTION CDM
+
+The process to Extract, Transform and Load (ETL) a data source to the ConcePTION CDM is [described with videos and slides that can be accessed in this folder](https://drive.google.com/drive/folders/18eo5X0SN88yUOD-edf-bmSt5e4JxRG28).
+
+A template of the ETL Documentation Document is available [at this link](https://docs.google.com/document/d/1ITGlaw9dQV1axn8iIIEyqHVbDybx8s7S/edit
+), and a completed example is [at this link](https://docs.google.com/document/d/1QXUkud6-O_jimjL_iMivQH056X-X0oJm/edit).
 
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki/Home/_edit#conceptiontools)
 
