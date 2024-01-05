@@ -15,7 +15,7 @@
 
 The [IMI-ConcePTION Project](https://www.imi-conception.eu/) has created a pipeline to conduct pharmacoepidemiology studies based on real-world data sources. To this date, the pipeline has been used in [multiple studies](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#published-studies-based-on-the-conception-pipeline) conducted by several European networks. The pipeline can be used to study use and safety of medicines in pregnancy and lactation, or for a vast range of different research questions.
 
-This wiki documents the reseources available online to adopt and apply the ConcePTION pipeline.
+This wiki documents the resources available online to adopt and apply the ConcePTION pipeline.
 
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
 
