@@ -94,7 +94,7 @@ Multiple open source functions are available to support studies conducted with t
    - [CountPersonTime](https://github.com/IMI-ConcePTION/CountPersonTime): this function splits the person time of each person, discards person time that is outside of the study period, and labels the remaining period with calendar years (or months or days) according to (possibly time-dependent) categorical variables; moreover, it computes person time per each of the events of interest, by applying censoring after the first occurrence of the event, and indicates whether an event is observed; finally, it counts events; the putput can be individual or aggregated.
    - [CountPrevalence](https://github.com/IMI-ConcePTION/CountPrevalence): this function is meant to be used in studies where point and/or period prevalence of one or more conditions, or prevalence of use of a medicinal product, need to be computed in multiple points or spans of times (years, or months, ...), possibly across strata of categorical variables such as age band and/or sex.
 
-   - **packages to produce archives of results** 
+- **packages to produce archives of results** 
 
   - [Cube](https://github.com/ARS-toscana/Cube/wiki): this function takes as input a dataset with measures labelled with a combination of the minimum levels of a set of predefined dimensions. A _dimension_ is a set of variables in hierarchical order. The set of variables in a dimension are called its _levels_. The function applies summary statistics (sum, mean, ...) to specified numeric columns. Summary statistics are computed over all the permutations of all levels of the dimensions, thus generating partial statistics.
 
