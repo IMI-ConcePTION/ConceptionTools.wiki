@@ -110,13 +110,18 @@ The following packages are under development
 
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
 
-## Link to the repositories of the ConcePTION Demonstration Projects
+## Repositories of studies using the ConcePTION Pipeline
 
+- ConcePTION Demonstration Projects
   - [Demonstration Project 1](https://github.com/IMI-ConcePTION/DP1-Neuropathic-pain)
   - [Demonstration Project 2](https://github.com/IMI-ConcePTION/DP2_SSRI-SNRI)
   - [Demonstration Project 3](https://github.com/IMI-ConcePTION/DP3-MS-SLE)
   - [Demonstration Project 4]() (access currently restricted)
   - [Demonstration Project 5]() (access currently restricted)
+
+- Other repositories
+  - [Covid Vaccine Monitoring](https://github.com/VAC4EU/CVM/wiki/Covid-Readiness-Monitoring-final-scripts-repository)
+
 
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
 
