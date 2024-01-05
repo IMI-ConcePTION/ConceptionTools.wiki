@@ -54,13 +54,19 @@ The requirements for a script executing the ETL design are described [at this li
 
 ## Quality checks
 
-...
+Two suites of level checks are available before starting any study on an instance of the ConcePTIOn CDM
+
+   - [Quality checks Level 1](https://github.com/UMC-Utrecht-RWE/INSIGHT-Level1) to assess the integrity of the ETL process from an original instance of a data source to a ConcePTION CDM instance, to provide feedback on the integrity of the ETL, and to produce high-level characterization of the data
+   - [Quality checks Level 2](https://github.com/UMC-Utrecht-RWE/INSIGHT-Level2) to assess internal consistency both within and between tables of the ConcePTION CDM instance
+
+A third suite can be used to support feasibility of a study by producing high-level characterization data tailored to the research question
+   - [Quality checks Level 3](https://github.com/UMC-Utrecht-RWE/INSIGHT-Level3)
 
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
 
 ## ConcePTION Pregnancy Algorithm
 
-...
+Real-world data sources do not necessarily come with a complete enumeration of the pregnancies experienced in their underlying populations. A novel algorithm was designed to create such list in a manner that van be tailored to the specifics of each data source. The algorithm is available [in this repository](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki).
 
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
 
