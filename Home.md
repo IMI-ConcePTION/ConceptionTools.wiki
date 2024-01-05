@@ -43,13 +43,13 @@ The requirements for a script executing the ETL design are described [at this li
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
 
 
-##Quality checks
+## Quality checks
 
 ...
 
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
 
-##ConcePTION Pregnancy Algorithm
+## ConcePTION Pregnancy Algorithm
 
 ...
 
