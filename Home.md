@@ -120,7 +120,7 @@ The following packages are under development
   - [Demonstration Project 5]() (access currently restricted)
 
 - Other repositories
-  - [Covid Vaccine Monitoring](https://github.com/VAC4EU/CVM/wiki/Covid-Readiness-Monitoring-final-scripts-repository)
+  - [Covid Vaccine Monitoring](https://github.com/VAC4EU/CVM/wiki/Covid-Vaccine-Monitoring-final-scripts-repository)
 
 
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
