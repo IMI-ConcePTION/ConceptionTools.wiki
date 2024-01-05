@@ -8,7 +8,7 @@
   - [Quality checks](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#quality-checks)
   - [ConcePTION Pregnancy Algorithm](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conception-pregnancy-algorithm)
   - [Open source functions to build and document study scripts](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#open-source-functions-to-build-and-document-study-scripts)
-  - [Link to the repositories of the ConcePTION Demonstration Projects](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#link-to-the-repositories-of-the-conception-demonstration-projects)
+  - [Repositories of studies using the ConcePTION pipeline](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#repositories-of-studies-using-the-conception-pipeline)
   - [Published studies based on the ConcePTION pipeline](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#published-studies-based-on-the-conception-pipeline)
 
 ## Introduction
