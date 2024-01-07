@@ -1,3 +1,7 @@
+
+<img src="https://github.com/IMI-ConcePTION/ConceptionTools/blob/master/CONCEPTION-logo-with-text.png" width="200"  alt="Logo of ConcePTION">
+
+
 # ConceptionTools
 
 ## Contents
