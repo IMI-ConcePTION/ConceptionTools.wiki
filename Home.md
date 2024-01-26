@@ -134,7 +134,7 @@ Multiple open source functions are available to support studies conducted with t
 
    
 - **tools to support study design** 
-   - [create_diagram](https://github.com/ARS-toscana/draw.ioR/wiki): this is a set of functions (in the future a package) which aims to transform an spreadsheet containing name of scripts and their input and output datasets to an XML understood by the software draw.io (now reachable to [diagrams.net](https://www.diagrams.net/)). After importing the diagram to draw.io, it can be modified in a GUI and exported as an image or HTML. Additional functionalities are under development, including the ability to link name of the scripts to the actula code in a GitHub repository, and to read codebooks of the input/output datasets to transform them in html pages, also linked to the the diagram. 
+   - [CreateDAG](https://github.com/ARS-toscana/GenerateDAG): this is a set of functions (in the future a package) which aims to document the flow of a study script. It transforma a spreadsheet containing name of scripts and their input and output datasets (index of the script) to a DAG in XML format, understood by the software draw.io (now reachable to [diagrams.net](https://www.diagrams.net/)). After importing the diagram to draw.io, it can be modified in a GUI and exported as an image or HTML. Additional functionalities are under development, including the ability to link name of the scripts to the actual code in a GitHub repository, and to read codebooks of the input/output datasets to transform them in html pages, also linked to the the diagram. A prototype of this representation is available at [this link](https://ars-toscana.github.io/Documentation/DAG_ROC20_Readiness.html) for the [Covid Vaccine Monitoring](https://github.com/VAC4EU/CVM/wiki/Covid-Vaccine-Monitoring-final-scripts-repository) study.
    
 The following packages are currently under development
 
@@ -156,7 +156,6 @@ The following packages are currently under development
 - Other repositories
   - [Early Covid Vaccine Monitoring](https://ars-toscana.github.io/ECVM/en/)
   - [Covid Vaccine Monitoring](https://github.com/VAC4EU/CVM/wiki/Covid-Vaccine-Monitoring-final-scripts-repository)
-
 
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
 
