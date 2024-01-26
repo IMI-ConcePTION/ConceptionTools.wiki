@@ -6,7 +6,7 @@
 
 ## Contents
   - [Introduction](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#introduction)
-  - [ConcePTION pipeline](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conception-pipeline)
+  - [ConcePTION pipeline](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#the-conception-pipeline)
   - [ConcePTION Common Data Model documentation](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conception-common-data-model-documentation)
   - [ConcePTION Catalogue of data sources](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conception-catalogue-of-data-sources)
   - [Tools to support Extract, Transform and Load of data sources to the ConcePTION CDM](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#tools-to-support-extract-transform-and-load-of-data-sources-to-the-conception-cdm)
@@ -34,7 +34,19 @@ The pipeline foresee 6 types of data (D1, ..., D6) and 5 steps of transformation
 
 The steps are as follows
 
-- D1 (original data) 
+- D1 - Original data: this is the original data source, collected for purposes non necessarily including research
+- T1 - Extract Transform and Load (ETL): this is the process of extracting from D1 an instance and converting it to a Common Data Model; in the IMI-ConcePTION project we use the ConcePTION CDM
+- D2 - Common Data Model: this is the result of the conversion
+- T2 - Create study variables: when a study protocol is specified, variables are derived from the CDM
+- D3 - Study variables: datasets containing the study subjects (pregnancies, persons, ...) and their study variables, as needed to enact the study protocol.
+- T3 - Apply study design: select, censor, match, ... as requested by the study protocol to create the analytic dataset
+- D4 - Analytic dataset: dataset ready to enter descriptive or statistical analysis
+- T4 - Data analysis: descriptive or statistical analysis
+- D5 - Results: dataset storing the results of the data analysis
+- T5 - Visualization: creation of figures and tables
+- D6 - Figures and tables 
+
+In the pipeline, all the data D1, D2, D3 and D4 are stored at the premises of the Data Access Partners (DAPs). T1 is programmed by the programmers of the DAP, while T2, T3 and T4 are included in a common program, The data D5 are shared in a secure environment. 
 
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
 
@@ -56,6 +68,8 @@ A simulated instance of the ConcePTION CDM is available [at this link](https://g
 The ConcePTION Catalogue of data sources was described in [this deliverable](https://www.imi-conception.eu/results/deliverables/).
 
 It can be accessed [at this link](https://conception-acc.molgeniscloud.org/conception/catalogue/#/) upon registration. Registration is currently restricted to members of the ConcePTION Consortium. 
+
+It describes the original data sources (D1) available to conduct studies.
 
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
 
