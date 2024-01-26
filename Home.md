@@ -6,6 +6,7 @@
 
 ## Contents
   - [Introduction](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#introduction)
+  - [ConcePTION pipeline](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conception-pipeline)
   - [ConcePTION Common Data Model documentation](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conception-common-data-model-documentation)
   - [ConcePTION Catalogue of data sources](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conception-catalogue-of-data-sources)
   - [Tools to support Extract, Transform and Load of data sources to the ConcePTION CDM](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#tools-to-support-extract-transform-and-load-of-data-sources-to-the-conception-cdm)
@@ -20,6 +21,20 @@
 The [IMI-ConcePTION Project](https://www.imi-conception.eu/) has created a pipeline to conduct pharmacoepidemiology studies based on real-world data sources. To this date, the pipeline has been used in [multiple studies](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#published-studies-based-on-the-conception-pipeline) conducted by several European networks. The pipeline can be used to study use and safety of medicines in pregnancy and lactation, or for a vast range of different research questions.
 
 This wiki documents the resources available online to adopt and apply the ConcePTION pipeline.
+
+[Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
+
+## The ConcePTION pipeline
+
+The ConcePTION pipeline represents the pathway of data transformations from original data to the figure and tables displaying results of a study as a sequence of 5 steps. The pipeline was first introduced in [Deliverable 7.5](https://zenodo.org/records/5829417#.YfraCerMK3A), based on a previous paper by Gini an colleagues available [at this link](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4780748/), and further detailed in [Deliverable 7.11](https://zenodo.org/records/5829464#.YfraFurMK3A).
+
+The pipeline foresee 6 types of data (D1, ..., D6) and 5 steps of transformations between them (T1, ..., T5). This is a graphical representation of the pipeline
+
+<img src="https://github.com/IMI-ConcePTION/ConceptionTools/blob/master/ConcePTION_pipeline.jpg" width="1000"  alt="Graphical representation of the ConcePTION pipeline">
+
+The steps are as follows
+
+- D1 (original data) 
 
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
 
