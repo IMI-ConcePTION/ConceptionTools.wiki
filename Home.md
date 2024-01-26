@@ -53,7 +53,7 @@ In the pipeline, all the data D1, D2, D3 and D4 are stored at the premises of th
 
 ## ConcePTION Catalogue of data sources
 
-The ConcePTION Catalogue of data sources was described in [this deliverable](https://www.imi-conception.eu/results/deliverables/).
+The ConcePTION Catalogue of data sources was described in [this deliverable](https://www.imi-conception.eu/results/deliverables/) and in the paper by Swertz and colleagues available at [this link](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9719789/).
 
 It can be accessed [at this link](https://conception-acc.molgeniscloud.org/conception/catalogue/#/) upon registration. Registration is currently restricted to members of the ConcePTION Consortium. 
 
