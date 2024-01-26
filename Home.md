@@ -28,7 +28,7 @@ This wiki documents the resources available online to adopt and apply the ConceP
 
 The ConcePTION pipeline represents the pathway of data transformations from original data to the figure and tables displaying results of a study as a sequence of 5 steps. The pipeline was first introduced in [Deliverable 7.5](https://zenodo.org/records/5829417#.YfraCerMK3A), based on a previous paper by Gini an colleagues available [at this link](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4780748/), and further detailed in [Deliverable 7.11](https://zenodo.org/records/5829464#.YfraFurMK3A).
 
-The pipeline foresee 6 types of data (D1, ..., D6) and 5 steps of transformations between them (T1, ..., T5). This is a graphical representation of the pipeline
+The pipeline foresees 6 types of data (D1, ..., D6) and 5 steps of transformations between them (T1, ..., T5). This is a graphical representation of the pipeline
 
 <img src="https://github.com/IMI-ConcePTION/ConceptionTools/blob/master/ConcePTION_pipeline.jpg" width="1000"  alt="Graphical representation of the ConcePTION pipeline">
 
@@ -50,9 +50,20 @@ In the pipeline, all the data D1, D2, D3 and D4 are stored at the premises of th
 
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
 
+
+## ConcePTION Catalogue of data sources
+
+The ConcePTION Catalogue of data sources was described in [this deliverable](https://www.imi-conception.eu/results/deliverables/).
+
+It can be accessed [at this link](https://conception-acc.molgeniscloud.org/conception/catalogue/#/) upon registration. Registration is currently restricted to members of the ConcePTION Consortium. 
+
+It describes the original data sources (D1 in the [ConcePTION pipeline](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#the-conception-pipeline)) available to conduct studies.
+
+[Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
+
 ## ConcePTION Common Data Model documentation
 
-The ConcePTION Common Data Model (CDM) was introduced in the paper by Thurin and colleagues, available at [this link](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9299060/).
+The ConcePTION Common Data Model (CDM) was introduced in [Deliverable 7.5](https://zenodo.org/records/5829417#.YfraCerMK3A) and published in the paper by Thurin and colleagues, available at [this link](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9299060/). It is the favorite D2 in the [ConcePTION pipeline](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#the-conception-pipeline).
 
 The ConcePTION CDM version 2.2. is documented as follows
   - data tables at [this link](https://docs.google.com/spreadsheets/d/1hc-TBOfEzRBthGP78ZWIa13C0RdhU7bK/edit#gid=1487494279)
@@ -63,19 +74,9 @@ A simulated instance of the ConcePTION CDM is available [at this link](https://g
 
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
 
-## ConcePTION Catalogue of data sources
-
-The ConcePTION Catalogue of data sources was described in [this deliverable](https://www.imi-conception.eu/results/deliverables/).
-
-It can be accessed [at this link](https://conception-acc.molgeniscloud.org/conception/catalogue/#/) upon registration. Registration is currently restricted to members of the ConcePTION Consortium. 
-
-It describes the original data sources (D1) available to conduct studies.
-
-[Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
-
 ## Tools to support Extract, Transform and Load of data sources to the ConcePTION CDM
 
-The process to Extract, Transform and Load (ETL) a data source to the ConcePTION CDM is [described with videos and slides that can be accessed in this folder](https://drive.google.com/drive/folders/18eo5X0SN88yUOD-edf-bmSt5e4JxRG28).
+The process to Extract, Transform and Load (ETL) a data source to the ConcePTION CDM (T1 in the [ConcePTION pipeline](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#the-conception-pipeline)) is [described with videos and slides that can be accessed in this folder](https://drive.google.com/drive/folders/18eo5X0SN88yUOD-edf-bmSt5e4JxRG28).
 
 A template of the ETL Documentation Document is available [at this link](https://docs.google.com/document/d/1ITGlaw9dQV1axn8iIIEyqHVbDybx8s7S/edit
 ), and a completed example is [at this link](https://docs.google.com/document/d/1QXUkud6-O_jimjL_iMivQH056X-X0oJm/edit).
@@ -87,7 +88,7 @@ The requirements for a script executing the ETL design are described [at this li
 
 ## Quality checks
 
-Two suites of level checks are available before starting any study on an instance of the ConcePTIOn CDM
+Two suites of level checks are available before starting any study on an instance of the ConcePTION CDM.
 
    - [Quality checks Level 1](https://github.com/UMC-Utrecht-RWE/INSIGHT-Level1) to assess the integrity of the ETL process from an original instance of a data source to a ConcePTION CDM instance, to provide feedback on the integrity of the ETL, and to produce high-level characterization of the data
    - [Quality checks Level 2](https://github.com/UMC-Utrecht-RWE/INSIGHT-Level2) to assess internal consistency both within and between tables of the ConcePTION CDM instance
@@ -105,14 +106,14 @@ Real-world data sources do not necessarily come with a complete enumeration of t
 
 ## Open source functions to build and document study scripts
 
-Multiple open source functions are available to support studies conducted with the ConcePTION pipeline 
+Multiple open source functions are available to support studies conducted with the [ConcePTION pipeline](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#the-conception-pipeline) 
 
-- **packages to retrieve records from the data**
+- **packages to retrieve records from the data (step T2)**
 
    - [CreateConceptSetDatasets](https://github.com/ARS-toscana/CreateConceptSetDatasets): this function retrieves records based on lists of codes (concept sets). It inspects a set of input tables af data and creates a group of datasets, each corresponding to a concept set. Each dataset contains the records of the input tables that match the corresponding concept set and is named out of it.
    - [CreateItemsetDatasets](https://github.com/ARS-toscana/CreateItemsetDatasets): this function retrieves records based on list of strings (item sets). It inspects a set of input tables af data and creates a group of datasets, each corresponding to a item set. Each dataset contains the records of the input tables that match the corresponding item set and is named out of it.
 
-- **packages to process records recordwise, or across records of the same subject** 
+- **packages to process records recordwise, or across records of the same subject (step T2)** 
 
    - [MergeFilterAndCollapse](https://github.com/ARS-toscana/MergeFilterAndCollapse): this function accesses a dataset containing one observation per unit of observation that is to be merged with one or more longitudinal datasets. The result is then filtered per some conditions (eg on the timeframe of the longitudinal observations), and then, as an option, collapsed to obtain again one record per unit of observation.
    - [CreateSpells](https://github.com/ARS-toscana/CreateSpells): this function takes as input a dataset with multiple time windows per unit of observation. Multiple categories of time windows may be recorded per unit, and time windows of the same unit may overlap, even within the same category. The purpose of the function is to create a dataset where the time windows of each person and category are disjoint (i.e., spells)
@@ -121,13 +122,13 @@ Multiple open source functions are available to support studies conducted with t
 
    - [ApplyComponentStrategy](https://github.com/ARS-toscana/ApplyComponentStrategy): this function takes as input a dataset where component algorithms have been assigned, and the instructions to build composite algorithms based on them. It produces a dataset where the composites have been calculated, and a dataset where the overlap of selected pairs of algorithms is computed
 
-- **packages to produce analytic datasets** 
+- **packages to produce analytic datasets (step T3)** 
 
    - [CreateFlowChart](https://github.com/IMI-ConcePTION/CreateFlowChart): this function applies exclusion criteria to a dataset of persons and produces the study population, as well as a dataset of counts of the impact of each exclusion criterion.
    - [CountPersonTime](https://github.com/IMI-ConcePTION/CountPersonTime): this function splits the person time of each person, discards person time that is outside of the study period, and labels the remaining period with calendar years (or months or days) according to (possibly time-dependent) categorical variables; moreover, it computes person time per each of the events of interest, by applying censoring after the first occurrence of the event, and indicates whether an event is observed; finally, it counts events; the putput can be individual or aggregated.
    - [CountPrevalence](https://github.com/IMI-ConcePTION/CountPrevalence): this function is meant to be used in studies where point and/or period prevalence of one or more conditions, or prevalence of use of a medicinal product, need to be computed in multiple points or spans of times (years, or months, ...), possibly across strata of categorical variables such as age band and/or sex.
 
-- **packages to produce archives of results** 
+- **packages to produce archives of results (step T4)** 
 
   - [Cube](https://github.com/ARS-toscana/Cube/wiki): this function takes as input a dataset with measures labelled with a combination of the minimum levels of a set of predefined dimensions. A _dimension_ is a set of variables in hierarchical order. The set of variables in a dimension are called its _levels_. The function applies summary statistics (sum, mean, ...) to specified numeric columns. Summary statistics are computed over all the permutations of all levels of the dimensions, thus generating partial statistics.
 
@@ -135,7 +136,7 @@ Multiple open source functions are available to support studies conducted with t
 - **tools to support study design** 
    - [create_diagram](https://github.com/ARS-toscana/draw.ioR/wiki): this is a set of functions (in the future a package) which aims to transform an spreadsheet containing name of scripts and their input and output datasets to an XML understood by the software draw.io (now reachable to [diagrams.net](https://www.diagrams.net/)). After importing the diagram to draw.io, it can be modified in a GUI and exported as an image or HTML. Additional functionalities are under development, including the ability to link name of the scripts to the actula code in a GitHub repository, and to read codebooks of the input/output datasets to transform them in html pages, also linked to the the diagram. 
    
-The following packages are under development
+The following packages are currently under development
 
    - [CreateDaysOfTreatment](https://github.com/IMI-ConcePTION/CreateDaysOfTreatment): this function takes as input a dataset containing longitudinal records of prescriptions or dispensings, alongside with other information (e.g., Defined Daily Dose (DDD)), and a ‘recipe’ of choice of the investigator. The output of CreateDOT is a new variable containing the number of days of treatment prescribed/dispensed, per individual prescription/dispensing record. 
   
@@ -153,6 +154,7 @@ The following packages are under development
   - [Demonstration Project 5]() (access currently restricted)
 
 - Other repositories
+  - [Early Covid Vaccine Monitoring](https://ars-toscana.github.io/ECVM/en/)
   - [Covid Vaccine Monitoring](https://github.com/VAC4EU/CVM/wiki/Covid-Vaccine-Monitoring-final-scripts-repository)
 
 
@@ -164,6 +166,7 @@ The following packages are under development
   - Durán CE, Riera-Arnau J, Abtahi S, Pajouheshnia R, Hoxhaj V, Gamba M, et al. Impact of the 2018 revised Pregnancy Prevention Programme by the European Medicines Agency on the use of oral retinoids in females of childbearing age in Denmark, Italy, Netherlands, and Spain: an interrupted time series analysis. Front Pharmacol. 2023;14:1207976. 
   - Abtahi S, Pajouheshnia R, Durán CE, Riera-Arnau J, Gamba M, Alsina E, et al. Impact of 2018 EU Risk Minimisation Measures and Revised Pregnancy Prevention Programme on Utilisation and Prescribing Trends of Medicinal Products Containing Valproate: An Interrupted Time Series Study. Drug Saf. 2023 Jun 9; 
   - Bots SH, Riera-Arnau J, Belitser SV, Messina D, Aragón M, Alsina E, et al. Myocarditis and pericarditis associated with SARS-CoV-2 vaccines: A population-based descriptive cohort and a nested self-controlled risk interval study using electronic health care data from four European countries. Frontiers in Pharmacology. 2022;13. Available from: https://www.frontiersin.org/articles/10.3389/fphar.2022.1038043
+  - Sturkenboom M, Messina D, Paoletti O, Burgos-Gonzalez A de, García-Poza P, Huerta C, et al. Cohort monitoring of 29 Adverse Events of Special Interest prior to and after COVID-19 vaccination in four large European electronic healthcare data sources. medRxiv; 2022. p. 2022.08.17.22278894. Available from: https://www.medrxiv.org/content/10.1101/2022.08.17.22278894v1
   - Willame C, Dodd C, Durán C, Elbers R, Gini R, Bartolini C, et al. Background rates of 41 Adverse Events of Special Interest for COVID-19 vaccines in 10 European healthcare databases - An ACCESS cohort study. Vaccine. 2022 Nov 22; Available from: https://www.sciencedirect.com/science/article/pii/S0264410X22014293. 
 
 
