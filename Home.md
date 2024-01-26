@@ -51,15 +51,6 @@ In the pipeline, all the data D1, D2, D3 and D4 are stored at the premises of th
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
 
 
-## ConcePTION Catalogue of data sources
-
-The ConcePTION Catalogue of data sources was described in [this deliverable](https://www.imi-conception.eu/results/deliverables/) and in the paper by Swertz and colleagues available at [this link](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9719789/).
-
-It can be accessed [at this link](https://conception-acc.molgeniscloud.org/conception/catalogue/#/) upon registration. Registration is currently restricted to members of the ConcePTION Consortium. 
-
-It describes the original data sources (D1 in the [ConcePTION pipeline](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#the-conception-pipeline)) available to conduct studies.
-
-[Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
 
 ## ConcePTION Common Data Model documentation
 
@@ -74,6 +65,16 @@ A simulated instance of the ConcePTION CDM is available [at this link](https://g
 
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
 
+## ConcePTION Catalogue of data sources
+
+The ConcePTION Catalogue of data sources was described in [this deliverable](https://www.imi-conception.eu/results/deliverables/) and in the paper by Swertz and colleagues available at [this link](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9719789/).
+
+It can be accessed [at this link](https://conception-acc.molgeniscloud.org/conception/catalogue/#/) upon registration. Registration is currently restricted to members of the ConcePTION Consortium. 
+
+It describes the original data sources (D1 in the [ConcePTION pipeline](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#the-conception-pipeline)) available to conduct studies.
+
+[Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
+
 ## Tools to support Extract, Transform and Load of data sources to the ConcePTION CDM
 
 The process to Extract, Transform and Load (ETL) a data source to the ConcePTION CDM (T1 in the [ConcePTION pipeline](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#the-conception-pipeline)) is [described with videos and slides that can be accessed in this folder](https://drive.google.com/drive/folders/18eo5X0SN88yUOD-edf-bmSt5e4JxRG28).
@@ -84,7 +85,6 @@ A template of the ETL Documentation Document is available [at this link](https:/
 The requirements for a script executing the ETL design are described [at this link](https://docs.google.com/document/d/1qpOyEg3fLhhd_bTN9ITIocidO7Aopeba/edit).
 
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
-
 
 ## Quality checks
 
