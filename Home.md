@@ -118,7 +118,7 @@ Multiple open source functions are available to support studies conducted with t
    - [MergeFilterAndCollapse](https://github.com/ARS-toscana/MergeFilterAndCollapse): this function accesses a dataset containing one observation per unit of observation that is to be merged with one or more longitudinal datasets. The result is then filtered per some conditions (eg on the timeframe of the longitudinal observations), and then, as an option, collapsed to obtain again one record per unit of observation.
    - [CreateSpells](https://github.com/ARS-toscana/CreateSpells): this function takes as input a dataset with multiple time windows per unit of observation. Multiple categories of time windows may be recorded per unit, and time windows of the same unit may overlap, even within the same category. The purpose of the function is to create a dataset where the time windows of each person and category are disjoint (i.e., spells)
 
-- **packages to inspect components of a same variable** 
+- **packages to inspect components of a same variable (step T2)** 
 
    - [ApplyComponentStrategy](https://github.com/ARS-toscana/ApplyComponentStrategy): this function takes as input a dataset where component algorithms have been assigned, and the instructions to build composite algorithms based on them. It produces a dataset where the composites have been calculated, and a dataset where the overlap of selected pairs of algorithms is computed
 
@@ -133,7 +133,7 @@ Multiple open source functions are available to support studies conducted with t
   - [Cube](https://github.com/ARS-toscana/Cube/wiki): this function takes as input a dataset with measures labelled with a combination of the minimum levels of a set of predefined dimensions. A _dimension_ is a set of variables in hierarchical order. The set of variables in a dimension are called its _levels_. The function applies summary statistics (sum, mean, ...) to specified numeric columns. Summary statistics are computed over all the permutations of all levels of the dimensions, thus generating partial statistics.
 
    
-- **tools to support study design** 
+- **tools to support study script development and documentation** 
    - [CreateDAG](https://github.com/ARS-toscana/GenerateDAG): this is a set of functions (in the future a package) which aims to document the flow of a study script. It transforma a spreadsheet containing name of scripts and their input and output datasets (index of the script) to a DAG in XML format, understood by the software draw.io (now reachable to [diagrams.net](https://www.diagrams.net/)). After importing the diagram to draw.io, it can be modified in a GUI and exported as an image or HTML. Additional functionalities are under development, including the ability to link name of the scripts to the actual code in a GitHub repository, and to read codebooks of the input/output datasets to transform them in html pages, also linked to the the diagram. A prototype of this representation is available at [this link](https://ars-toscana.github.io/Documentation/DAG_ROC20_Readiness.html) for the [Covid Vaccine Monitoring](https://github.com/VAC4EU/CVM/wiki/Covid-Vaccine-Monitoring-final-scripts-repository) study.
    
 The following packages are currently under development
