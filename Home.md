@@ -162,6 +162,7 @@ The following packages are currently under development
 
 ## Published studies based on the ConcePTION pipeline
 
+  - Hurley E, Geisler BP, Lupattelli A, Poblador-Plou B, Lassalle R, Jové J, et al. COVID-19 and pregnancy: A European study on pre- and post-infection medication use. Eur J Clin Pharmacol. 2024 Feb 12. doi: 10.1007/s00228-024-03639-z.
   - Abtahi S, Pajouheshnia R, Durán CE, Riera-Arnau J, Gamba M, Alsina E, et al. Impact of 2018 EU Risk Minimisation Measures and Revised Pregnancy Prevention Programme on Utilisation and Prescribing Trends of Medicinal Products Containing Valproate: An Interrupted Time Series Study. Drug Saf. 2023 Jun 9; https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10252161/
   - Bots SH, Riera-Arnau J, Belitser SV, Messina D, Aragón M, Alsina E, et al. Myocarditis and pericarditis associated with SARS-CoV-2 vaccines: A population-based descriptive cohort and a nested self-controlled risk interval study using electronic health care data from four European countries. Frontiers in Pharmacology. 2022;13. Available from: https://www.frontiersin.org/articles/10.3389/fphar.2022.1038043
   - Durán CE, Riera-Arnau J, Abtahi S, Pajouheshnia R, Hoxhaj V, Gamba M, et al. Impact of the 2018 revised Pregnancy Prevention Programme by the European Medicines Agency on the use of oral retinoids in females of childbearing age in Denmark, Italy, Netherlands, and Spain: an interrupted time series analysis. Front Pharmacol. 2023;14:1207976. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10469888/
