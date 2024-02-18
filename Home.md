@@ -10,7 +10,7 @@
   - [ConcePTION Common Data Model documentation](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conception-common-data-model-documentation)
   - [ConcePTION Catalogue of data sources](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conception-catalogue-of-data-sources)
   - [Tools to support Extract, Transform and Load of data sources to the ConcePTION CDM](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#tools-to-support-extract-transform-and-load-of-data-sources-to-the-conception-cdm)
-  - [Quality checks](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#quality-checks)
+  - [INSIGHT-Quality checks](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#quality-checks)
   - [ConcePTION Pregnancy Algorithm](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conception-pregnancy-algorithm)
   - [Open source functions to build and document study scripts](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#open-source-functions-to-build-and-document-study-scripts)
   - [Repositories of studies using the ConcePTION pipeline](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#repositories-of-studies-using-the-conception-pipeline)
