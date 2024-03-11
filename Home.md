@@ -153,7 +153,7 @@ The following packages are currently under development
   - [Demonstration Project 4]() (access currently restricted)
   - [Demonstration Project 5]() (access currently restricted)
 
-- Other repositories
+- VAC4EU repositories
   - [Early Covid Vaccine Monitoring](https://ars-toscana.github.io/ECVM/en/)
   - [Covid Vaccine Monitoring](https://github.com/VAC4EU/CVM/wiki/Covid-Vaccine-Monitoring-final-scripts-repository)
   - [Covid Vaccines Effectiveness](https://github.com/VAC4EU/CoVE-Public)
