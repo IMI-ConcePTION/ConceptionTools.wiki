@@ -26,7 +26,7 @@ This wiki documents the resources available online to adopt and apply the ConceP
 
 ## The ConcePTION pipeline
 
-The ConcePTION pipeline represents the pathway of data transformations from original data to the figure and tables displaying results of a study as a sequence of 5 steps. The pipeline was first introduced in [Deliverable 7.5](https://zenodo.org/records/5829417#.YfraCerMK3A), based on a previous paper by Gini and colleagues available [at this link](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4780748/), and further detailed in [Deliverable 7.11](https://zenodo.org/records/5829464#.YfraFurMK3A).
+The ConcePTION pipeline represents the pathway of data transformations from original data to the figure and tables displaying results of a study as a sequence of 5 steps. The pipeline was first introduced in [Deliverable 7.5](https://zenodo.org/records/5829417#.YfraCerMK3A) and further detailed in [Deliverable 7.11](https://zenodo.org/records/5829464#.YfraFurMK3A).
 
 The pipeline foresees 6 types of data (D1, ..., D6) and 5 steps of transformations between them (T1, ..., T5). This is a graphical representation of the pipeline
 
@@ -54,7 +54,7 @@ In the pipeline, all the data D1, D2, D3 and D4 are stored at the premises of th
 
 ## ConcePTION Common Data Model documentation
 
-The ConcePTION Common Data Model (CDM) was introduced in [Deliverable 7.5](https://zenodo.org/records/5829417#.YfraCerMK3A) and published in the paper by Thurin and colleagues, available at [this link](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9299060/). It is the favorite D2 in the [ConcePTION pipeline](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#the-conception-pipeline).
+The ConcePTION Common Data Model (CDM) was introduced in [Deliverable 7.5](https://zenodo.org/records/5829417#.YfraCerMK3A) and published in the paper by Thurin and colleagues, available at [this link](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9299060/). It is the currently used D2 in the [ConcePTION pipeline](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#the-conception-pipeline), but the pipeline may also be applied to other CDM.
 
 The ConcePTION CDM version 2.2. is documented as follows
   - data tables at [this link](https://docs.google.com/spreadsheets/d/1hc-TBOfEzRBthGP78ZWIa13C0RdhU7bK/edit#gid=1487494279)
@@ -96,17 +96,19 @@ Two suites of level checks are available before starting any study on an instanc
 A third suite can be used to support feasibility of a study by producing high-level characterization data tailored to the research question
    - [INSIGHT Level 3](https://github.com/UMC-Utrecht-RWE/INSIGHT-Level3)
 
+A paper describing the level checks is pre-printed and can be found [in this link](https://www.medrxiv.org/content/10.1101/2023.10.30.23297753v1)
+
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
 
 ## ConcePTION Pregnancy Algorithm
 
-Real-world data sources do not necessarily come with a complete enumeration of the pregnancies experienced in their underlying populations. A novel algorithm was designed to create such list in a manner that van be tailored to the specifics of each data source. The algorithm is available [in this repository](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki).
+An updated algorithm was designed based on the work of Matcho et al. available at [this link](https://pubmed.ncbi.nlm.nih.gov/29389968/) to create an algorithm to identify pregnancies in real world data sources that can be tailored to the specifics of each data source. The algorithm is available [in this repository](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki).
 
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
 
 ## Open source functions to build and document study scripts
 
-Multiple open source functions are available to support studies conducted with the [ConcePTION pipeline](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#the-conception-pipeline) 
+Multiple open-source functions are available to support studies conducted with the [ConcePTION pipeline](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#the-conception-pipeline) 
 
 - **packages to retrieve records from the data (step T2)**
 
@@ -125,7 +127,7 @@ Multiple open source functions are available to support studies conducted with t
 - **packages to produce analytic datasets (step T3)** 
 
    - [CreateFlowChart](https://github.com/IMI-ConcePTION/CreateFlowChart): this function applies exclusion criteria to a dataset of persons and produces the study population, as well as a dataset of counts of the impact of each exclusion criterion.
-   - [CountPersonTime](https://github.com/IMI-ConcePTION/CountPersonTime): this function splits the person time of each person, discards person time that is outside of the study period, and labels the remaining period with calendar years (or months or days) according to (possibly time-dependent) categorical variables; moreover, it computes person time per each of the events of interest, by applying censoring after the first occurrence of the event, and indicates whether an event is observed; finally, it counts events; the putput can be individual or aggregated.
+   - [CountPersonTime](https://github.com/IMI-ConcePTION/CountPersonTime): this function splits the person time of each person, discards person time that is outside of the study period, and labels the remaining period with calendar years (or months or days) according to (possibly time-dependent) categorical variables; moreover, it computes person time per each of the events of interest, by applying censoring after the first occurrence of the event, and indicates whether an event is observed; finally, it counts events; the output can be individual or aggregated.
    - [CountPrevalence](https://github.com/IMI-ConcePTION/CountPrevalence): this function is meant to be used in studies where point and/or period prevalence of one or more conditions, or prevalence of use of a medicinal product, need to be computed in multiple points or spans of times (years, or months, ...), possibly across strata of categorical variables such as age band and/or sex.
 
 - **packages to produce archives of results (step T4)** 
@@ -170,5 +172,17 @@ The following packages are currently under development
   - Sturkenboom M, Messina D, Paoletti O, Burgos-Gonzalez A de, García-Poza P, Huerta C, et al. Cohort monitoring of 29 Adverse Events of Special Interest prior to and after COVID-19 vaccination in four large European electronic healthcare data sources. medRxiv; 2022. p. 2022.08.17.22278894. Available from: https://www.medrxiv.org/content/10.1101/2022.08.17.22278894v1
   - Willame C, Dodd C, Durán C, Elbers R, Gini R, Bartolini C, et al. Background rates of 41 Adverse Events of Special Interest for COVID-19 vaccines in 10 European healthcare databases - An ACCESS cohort study. Vaccine. 2022 Nov 22; Available from: https://www.sciencedirect.com/science/article/pii/S0264410X22014293. 
 
+## Publicly available reports based on the ConcePTION pipeline for EMA funded projects 
+
+- Durán, C. E., Messina, D., Gini, R., Riefolo, F., Aragón, M., Belitser, S., Bissacco, C. A., Bots, S. H., de Burgos, A., Carreras-Martínez, J. J., Correcher-Martínez, E., Douglas, I., Garcia-Poza, P., Girardi, A., Herings, R., Hoxhaj, V., Huerta, C., Hyeraci, G., Ientile, V., … Sturkenboom, M. (2023). Rapid Safety Assessment of SARS-CoV-2 Vaccines in EU Member States using Electronic Health Care Data Sources (COVID Vaccine Monitor-CVM study): Final Study Report for WP3 (electronic health record data). Lessons Learned about Methods of Monitoring COVID-19 Vaccine Safety., Utrecht, the Netherlands. Zenodo. https://doi.org/10.5281/zenodo.10093613 
+- Martín-Merino, E., Riefolo, F., Vaz, T., Grimaldi, L., & Gini, R. (2023). Covid Vaccines Effectiveness (CoVE) Effectiveness of heterologous and booster COVID-19 vaccination in 5 European countries, using a cohort approach in children and adults with a full primary COVID-19 vaccination regimen. Zenodo. https://doi.org/10.5281/zenodo.7858776
+- Sturkenboom, M., Messina, D., Paoletti, O., de Burgos, A., Garcia, P., Huerta Álvarez Consuelo, Llorente, A., Klungel, O., Martin, M., Martinez, M., Martin, I., Overbeek, J., Souverein, P., Swart, K., & Gini, R. (2022). Cohort monitoring of Adverse Events of Special Interest and COVID-19 diagnoses prior to and after COVID-19 vaccination (1.0). Zenodo. https://doi.org/10.5281/zenodo.6762311
+- Willame, C., Dodd, C., Gini, R., Durán, C., Thomsen, R., Wang, L., Gedebjerg, A., Kahlert, J., Ehrenstein, V., Bartolini, C., Droz, C., Moore, N., Haug, U., Schink, T., Diez-Domingo, J., Mira-Iglesias, A., Vergara-Hernández, C., Carreras, J., Villalobos, F., … Sturkenboom, M. (2021). Background rates of Adverse Events of Special Interest for monitoring COVID-19 vaccines (2.0). Zenodo. https://doi.org/10.5281/zenodo.5255870 
+- Hurley, E., Sturkenboom, M., Poblador-Plou, B., Sanfelix-Gimeno, G., Sanchez, F., Hurtado, I., Rodriguez, C., Jordan, S., Thayer, D., Scanlon, I., Bartolini, C., Limoncella, G., Gini, R., & Nordeng, H. (2021). COVID-19 infection and medicines in pregnancy – a multinational registry based study Medication use in pregnant women with COVID-19: an interim report. Zenodo. https://doi.org/10.5281/zenodo.5775644 
+- Hurley, E., Sturkenboom, M., Nordeng, H., & CONSIGN consortium. (2023). COVID-19 infection and medicines in pregnancy – a multinational electronic health records/registry-based study. Zenodo. https://doi.org/10.5281/zenodo.10091496
+- Hurley, E., Sturkenboom, M., Poblador-Plou, B., Sanfelix-Gimeno, G., Sanchez, F., Hurtado, I., Rodriguez, C., Jordan, S., Thayer, D., Scanlon, I., Bartolini, C., Limoncella, G., Gini, R., & Nordeng, H. (2021). COVID-19 infection and medicines in pregnancy – a multinational registry based study Medication use in pregnant women with COVID-19: an interim report. Zenodo. https://doi.org/10.5281/zenodo.5775644
+- Sturkenboom, M., Klungel, O., Durán, C. E., Riera-Arnau, J., Abtahi, S., Pajouheshnia, R., Hoxhaj, V., Gamba, M., Dodd, C., Alsina, E., Martin-Perez, M., Garcia-Poza, P., Llorente-Garcia, A., Gonzalez-Bermejo, D., Ibánez, L., Sabaté, M., Vidal, X., Ballarín, E., Sanfélix-Gimeno, G., … Erikstrup-Hallgreen, C. (2023). Impact of EU Label Changes and Revised Pregnancy Prevention Programme for Oral Retinoid-Containing Medicinal Products: acitretin, alitretinoin and isotretinoin (2.1). Zenodo. https://doi.org/10.5281/zenodo.8317445 
+- Klungel, O., Sturkenboom, M., Abtahi, S., Pajouheshnia, R., Durán Salinas, C., Riera Arnau, J., Dodd, C., Gardarsdottir, H., Souverein, P., Hoxhaj, V., Siiskonen, S. J., Gamba, M., Alsina, E., Huerta, C., Bermejo, D. G., Corominas, D. M., Martín-Pérez, M., Garcia-Poza, P., García, A. L., … Lely, T. (2022). Impact of EU label changes and revised pregnancy prevention programme for medicinal products containing valproate: utilisation and prescribing trends (v3.1). Zenodo. https://doi.org/10.5281/zenodo.7074588 
+- Sturkenboom, M., Messina, D., Paoletti, O., de Burgos, A., Garcia, P., Huerta Álvarez Consuelo, Llorente, A., Klungel, O., Martin, M., Martinez, M., Martin, I., Overbeek, J., Souverein, P., Swart, K., & Gini, R. (2022). Cohort monitoring of Adverse Events of Special Interest and COVID-19 diagnoses prior to and after COVID-19 vaccination (1.0). Zenodo. https://doi.org/10.5281/zenodo.6762311
 
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
