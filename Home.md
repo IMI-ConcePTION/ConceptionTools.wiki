@@ -92,9 +92,7 @@ Two suites of level checks are available before starting any study on an instanc
 
    - [INSIGHT Level 1](https://github.com/UMC-Utrecht-RWE/INSIGHT-Level1) to assess the integrity of the ETL process from an original instance of a data source to a ConcePTION CDM instance, to provide feedback on the integrity of the ETL, and to produce high-level characterization of the data
    - [INSIGHT Level 2](https://github.com/UMC-Utrecht-RWE/INSIGHT-Level2) to assess internal consistency both within and between tables of the ConcePTION CDM instance
-
-A third suite can be used to support feasibility of a study by producing high-level characterization data tailored to the research question
-   - [INSIGHT Level 3](https://github.com/UMC-Utrecht-RWE/INSIGHT-Level3)
+   - [INSIGHT Level 3](https://github.com/UMC-Utrecht-RWE/INSIGHT-Level3) A third suite can be used to support feasibility of a study by producing high-level characterization data tailored to the research question
 
 A paper by Hoxhaj et al. describing the level checks is pre-printed and can be found [in this link](https://www.medrxiv.org/content/10.1101/2023.10.30.23297753v1)
 
