@@ -15,6 +15,7 @@
   - [Open source functions to build and document study scripts](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#open-source-functions-to-build-and-document-study-scripts)
   - [Repositories of studies using the ConcePTION pipeline](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#repositories-of-studies-using-the-conception-pipeline)
   - [Published studies based on the ConcePTION pipeline](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#published-studies-based-on-the-conception-pipeline)
+- [Publicly available reports based on the ConcePTION pipeline for EMA funded projects]((https://github.com/IMI-ConcePTION/ConceptionTools/wiki#publicly-available-reports-based-on-the-conception-pipeline)  
 
 ## Introduction
 
