@@ -96,7 +96,7 @@ Two suites of level checks are available before starting any study on an instanc
 A third suite can be used to support feasibility of a study by producing high-level characterization data tailored to the research question
    - [INSIGHT Level 3](https://github.com/UMC-Utrecht-RWE/INSIGHT-Level3)
 
-A paper describing the level checks is pre-printed and can be found [in this link](https://www.medrxiv.org/content/10.1101/2023.10.30.23297753v1)
+A paper by Hoxhaj et al. describing the level checks is pre-printed and can be found [in this link](https://www.medrxiv.org/content/10.1101/2023.10.30.23297753v1)
 
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
 
