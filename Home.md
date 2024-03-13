@@ -27,7 +27,7 @@ This wiki documents the resources available online to adopt and apply the ConceP
 
 ## The ConcePTION pipeline
 
-The ConcePTION pipeline represents the pathway of data transformations from original data to the figure and tables displaying results of a study as a sequence of 5 steps. The pipeline was first introduced in [Deliverable 7.5](https://zenodo.org/records/5829417#.YfraCerMK3A) and further detailed in [Deliverable 7.11](https://zenodo.org/records/5829464#.YfraFurMK3A).
+The ConcePTION pipeline represents the pathway of data transformations from original data to the figure and tables displaying results of a study as a sequence of 5 steps. The pipeline was first introduced in [Deliverable 7.5](https://zenodo.org/records/5829417#.YfraCerMK3A) based on a previous paper by [Gini and colleagues](http://repository.edm-forum.org/egems/vol4/iss1/2), and further detailed in [Deliverable 7.11](https://zenodo.org/records/5829464#.YfraFurMK3A).
 
 The pipeline foresees 6 types of data (D1, ..., D6) and 5 steps of transformations between them (T1, ..., T5). This is a graphical representation of the pipeline
 
