@@ -159,6 +159,14 @@ The following packages are currently under development
   - [Covid Vaccine Monitoring](https://github.com/VAC4EU/CVM/wiki/Covid-Vaccine-Monitoring-final-scripts-repository)
   - [Covid Vaccines Effectiveness](https://github.com/VAC4EU/CoVE-Public)
 
+- CONSIGN project
+ - [COVID-19 infection and medicines in pregnancy](https://github.com/UMC-Utrecht-RWE/CONSIGN-public) 
+
+- EU PE & PV Research Network
+ - [Risk minimization measures for Valproates](https://github.com/LOT4/LOT4STUDIES) 
+ - [Risk minimization measures for Retinoids](https://github.com/LOT4/LOT4STUDIES) 
+
+
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
 
 ## Published studies based on the ConcePTION pipeline
