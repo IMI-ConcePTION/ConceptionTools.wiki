@@ -128,6 +128,7 @@ Multiple open-source functions are available to support studies conducted with t
    - [CreateFlowChart](https://github.com/IMI-ConcePTION/CreateFlowChart): this function applies exclusion criteria to a dataset of persons and produces the study population, as well as a dataset of counts of the impact of each exclusion criterion.
    - [CountPersonTime](https://github.com/IMI-ConcePTION/CountPersonTime): this function splits the person time of each person, discards person time that is outside of the study period, and labels the remaining period with calendar years (or months or days) according to (possibly time-dependent) categorical variables; moreover, it computes person time per each of the events of interest, by applying censoring after the first occurrence of the event, and indicates whether an event is observed; finally, it counts events; the output can be individual or aggregated.
    - [CountPrevalence](https://github.com/IMI-ConcePTION/CountPrevalence): this function is meant to be used in studies where point and/or period prevalence of one or more conditions, or prevalence of use of a medicinal product, need to be computed in multiple points or spans of times (years, or months, ...), possibly across strata of categorical variables such as age band and/or sex.
+   - [GenerateMatchedDataset](https://github.com/ARS-toscana/GenerateMatchedDataset/wiki): this function takes as input at least two datasets, main_input and candidate_matches, each listing units of observations just once. It generates pairwise combinations of the units of observations, matched on a number of criteria, which may or may not involve time. A limited number of pairs per each unit of observation of main_input may be specified, or the complete set of pairs may be generated, if requested and if memory allows.
 
 - **packages to produce archives of results (step T4)** 
 
@@ -140,8 +141,9 @@ Multiple open-source functions are available to support studies conducted with t
 The following packages are currently under development
 
    - [CreateDaysOfTreatment](https://github.com/IMI-ConcePTION/CreateDaysOfTreatment): this function takes as input a dataset containing longitudinal records of prescriptions or dispensings, alongside with other information (e.g., Defined Daily Dose (DDD)), and a ‘recipe’ of choice of the investigator. The output of CreateDOT is a new variable containing the number of days of treatment prescribed/dispensed, per individual prescription/dispensing record. 
+   - [GenerateTDDataset](https://github.com/ARS-toscana/GenerateTDDataset/wiki): this function takes as input two datasets of time-dependent variables (TD datasets) and generates a third TD dataset where all the variables are listed with updated, non-overlapping periods of validity. If the periods of observations of the two datasets are different, the function provides options to assign the value of the TD variables during the unobserved periods.
   
-   - [GenerateMatchedDataset](https://github.com/ARS-toscana/GenerateMatchedDataset/wiki): this function takes as input at least two datasets, main_input and candidate_matches, each listing units of observations just once. It generates pairwise combinations of the units of observations, matched on a number of criteria, which may or may not involve time. A limited number of pairs per each unit of observation of main_input may be specified, or the complete set of pairs may be generated, if requested and if memory allows.
+   
 
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
 
