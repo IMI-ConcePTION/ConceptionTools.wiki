@@ -101,7 +101,7 @@ A paper by Hoxhaj et al. describing the level checks is pre-printed and can be f
 
 ## ConcePTION Pregnancy Algorithm
 
-An updated algorithm was designed based on the work of Matcho et al. available at [this link](https://pubmed.ncbi.nlm.nih.gov/29389968/) to create an algorithm to identify pregnancies in real world data sources that can be tailored to the specifics of each data source. The algorithm is available [in this repository](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki).
+An updated algorithm was designed based on the work of Matcho et al. available at [this link](https://pubmed.ncbi.nlm.nih.gov/29389968/) to create an algorithm to identify pregnancies in real world data sources that can be tailored to the specifics of each data source. The algorithm is available [in this repository](https://github.com/ARS-toscana/ConcePTIONAlgorithmPregnancies/wiki). This work is reported in Deliverable 7.16 available [at this link](https://zenodo.org/records/13860418).
 
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
 
