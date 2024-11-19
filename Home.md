@@ -171,6 +171,13 @@ The following packages are currently under development
 
 [Back to the Table of Contents of this Wiki](https://github.com/IMI-ConcePTION/ConceptionTools/wiki#conceptiontools)
 
+## Published studies by Work Package 7 members
+
+- Hollestelle MJ, van der Graaf R, Sturkenboom MC, van Delden JJ. An ethics framework for the transition to an operational learning healthcare system. Learn Health Syst. 2024 Mar 14;8(3):e10414. doi: 10.1002/lrh2.10414. PMID: 39036527; PMCID: PMC11257051.
+- Hollestelle MJ, van der Graaf R, Sturkenboom MCJM, Cunnington M, van Delden JJM. Building a Sustainable Learning Health Care System for Pregnant and Lactating People: Interview Study Among Data Access Providers. JMIR Pediatr Parent. 2024 Feb 8;7:e47092. doi: 10.2196/47092. PMID: 38329780; PMCID: PMC10884907
+- Hollestelle MJ, van der Graaf R, Sturkenboom MC, van Delden JJ. Stimulating solidarity to improve knowledge on medications used during pregnancy : A contribution from the ConcePTION project. BMC Med Ethics. 2023 Jun 27;24(1):44. doi: 10.1186/s12910-023-00924-x. PMID: 37370079; PMCID: PMC10304330.
+- Thurin NH, Pajouheshnia R, Roberto G, Dodd C, Hyeraci G, Bartolini C, Paoletti O, Nordeng H, Wallach-Kildemoes H, Ehrenstein V, Dudukina E, MacDonald T, De Paoli G, Loane M, Damase-Michel C, Beau AB, Droz-Perroteau C, Lassalle R, Bergman J, Swart K, Schink T, Cavero-Carbonell C, Barrachina-Bonet L, Gomez-Lumbreras A, Giner-Soriano M, Aragón M, Neville AJ, Puccini A, Pierini A, Ientile V, Trifirò G, Rissmann A, Leinonen MK, Martikainen V, Jordan S, Thayer D, Scanlon I, Georgiou ME, Cunnington M, Swertz M, Sturkenboom M, Gini R. From Inception to ConcePTION: Genesis of a Network to Support Better Monitoring and Communication of Medication Safety During Pregnancy and Breastfeeding. Clin Pharmacol Ther. 2022 Jan;111(1):321-331. doi: 10.1002/cpt.2476. Epub 2021 Nov 26. PMID: 34826340; PMCID: PMC9299060.
+
 ## Published studies based on the ConcePTION pipeline
 
   - Hurley E, Geisler BP, Lupattelli A, Poblador-Plou B, Lassalle R, Jové J, et al. COVID-19 and pregnancy: A European study on pre- and post-infection medication use. Eur J Clin Pharmacol. 2024 Feb 12. doi: 10.1007/s00228-024-03639-z.
